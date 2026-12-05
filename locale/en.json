@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delete all archived",
+    "description": "Lists every archived conversation and permanently deletes it: the session log and attachments on disk, plus the entry in the archive list.",
+    "detail": "docs/DETAIL.md"
+  }
+}
